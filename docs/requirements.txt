@@ -39,8 +39,10 @@ mdurl==0.1.2
     # via markdown-it-py
 myst-parser==2.0.0
     # via -r requirements.in
-packaging==23.1
-    # via sphinx
+packaging==26.0
+    # via
+    #   sphinx
+    #   wheel
 pygments==2.16.1
     # via
     #   -r requirements.in
@@ -86,7 +88,7 @@ sphinxcontrib-serializinghtml==1.1.9
     # via sphinx
 urllib3==2.0.4
     # via requests
-wheel==0.41.2
+wheel==0.46.2
     # via sphinx-togglebutton
 
 # The following packages are considered to be unsafe in a requirements file:
